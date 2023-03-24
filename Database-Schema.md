@@ -8,3 +8,23 @@
 | `session token`   | string      | not null, indexed, unique |
 | `created_at`      | datetime    | not null                  |
 | `updated_at`      | datetime    | not null                  |
+- index on `email, unique: true`
+- index on `session_token, unique: true`
+
+## `products`
+| `column name` | `data type` | `details`                      |
+|---------------|-------------|--------------------------------|
+| `id`          | bigint      | not null, primary key          |
+| `seller_id`   | string      | not null, indexed, foreign key |
+| `name`        | string      | not null                       |
+| `price`       | float       | not null                       |
+| `description` | text        | not null                       |
+| `category`    | string      | not null, indexed              |
+| `created_at`  | datetime    | not null                       |
+| `updated_at`  | datetime    | not null                       |
+- index on `seller_id`
+- index on `category`
+- `seller_id` references `user`
+
+
+
