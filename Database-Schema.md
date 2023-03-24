@@ -1,0 +1,10 @@
+## `users`
+| column name       |  data type  |  details                  |
+|-------------------|-------------|---------------------------|
+| `id`              | bigint      | not null, primary key     |
+| `username`        | string      | not null, indexed, unique |
+| `email`           | string      | not null, indexed, unique |
+| `password digest` | string      | not null                  |
+| `session token`   | string      | not null, indexed, unique |
+| `created_at`      | datetime    | not null                  |
+| `updated_at`      | datetime    | not null                  |
