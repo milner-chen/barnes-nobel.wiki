@@ -30,7 +30,7 @@
 - `seller_id` references `user`
 - `belongs_to user`
 
-## cart_items
+## `cart_items`
 | `column name` | `data type` | `details`                      |
 |---------------|-------------|--------------------------------|
 | `id`          | bigint      | not null, primary key          |
@@ -46,7 +46,7 @@
 - `belongs_to user`
 - `belongs_to product`
 
-## wishlists
+## `wishlists`
 | `column name` | `data type` | `details`                      |
 |---------------|-------------|--------------------------------|
 | `id`          | bigint      | not null, primary key          |
@@ -59,7 +59,7 @@
 - `belongs_to user`
 - `has_many wishlist_items`
 
-## wishlist_items
+## `wishlist_items`
 | `column name` | `data type` | `details`                      |
 |---------------|-------------|--------------------------------|
 | `id`          | bigint      | not null, primary key          |
