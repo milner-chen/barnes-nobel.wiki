@@ -26,5 +26,18 @@
 - index on `category`
 - `seller_id` references `user`
 
+## cart_items
+| `column name` | `data type` | `details`                      |
+|---------------|-------------|--------------------------------|
+| `id`          | bigint      | not null, primary key          |
+| `user_id`     | bigint      | not null, indexed, foreign key |
+| `product_id`  | bigint      | not null, indexed, foreign key |
+| `quantity`    | integer     | not null                       |
+| `created_at`  | datetime    | not null                       |
+| `updated_at`  | datetime    | not null                       |
+- index on `user_id`
+- index on `product_id`
+- `user_id` references `user`
+- `product_id` references `product`
 
 
