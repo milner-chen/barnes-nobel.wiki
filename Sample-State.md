@@ -1,4 +1,6 @@
 ```js
+
+{
     entitites: {
         users: {
             5: {
@@ -18,28 +20,28 @@
                 category: 'Classics'
             }
         },
-        cartItems: {
+        cart_items: {
             1: {
                 id: 1,
-                userId: 3,
-                productId: 7,
+                user_id: 3,
+                product_id: 7,
                 quantity: 1
             }
         },
         wishlists: {
             2: {
                 id: 2,
-                userId: 3,
+                user_id: 3,
                 name: 'christmas gifts',
                 description: 'what to get people for christmas'
             }
         },
-        whishlistItems: {
+        whishlist_items: {
             4: {
                 id: 4,
-                wishlistId: 2,
-                productId: 19,
-                inCart: false
+                wishlist_id: 2,
+                product_id: 19,
+                in_cart: false
             }
         }
     },
@@ -55,4 +57,5 @@
         postErrors: []
     }
 }
+
 ```
