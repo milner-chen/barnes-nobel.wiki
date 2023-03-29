@@ -1,0 +1,8 @@
+- `/`
+    - `Splash`
+- `/products`
+    - `ProductsIndex`
+- `/products/:productId`
+    - `ProductShow`
+-`/whishlists/:wishlistId`
+    - `WishlistShow`
