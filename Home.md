@@ -2,7 +2,7 @@ Welcome to the barnes-nobel wiki!
 
 # Barnes & Nobel Proposal
 
-- [MVP List](https://github.com/milner-chen/barnes-nobel/wiki/MVP-List)
+- [Features List](https://github.com/milner-chen/barnes-nobel/wiki/Features-List)
 - [Database Schema](https://github.com/milner-chen/barnes-nobel/wiki/Database-Schema)
 - [Sample State](https://github.com/milner-chen/barnes-nobel/wiki/Sample-State)
 - [Frontend Routes and Components]()
