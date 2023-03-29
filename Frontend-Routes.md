@@ -4,5 +4,5 @@
     - `ProductsIndex`
 - `/products/:productId`
     - `ProductShow`
--`/whishlists/:wishlistId`
+- `/whishlists/:wishlistId`
     - `WishlistShow`
