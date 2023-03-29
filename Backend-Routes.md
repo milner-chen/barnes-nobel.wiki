@@ -19,5 +19,5 @@
 `wishlists`
 - `GET api/wishlists/:id` - return a wishlist of items
 - `POST api/wishlists/:id` - create a wishlist
-- `DELETE api/wishlist/:id` - delete a wishlist
-- `PATCH api/wishlist/:id` - update a wishlist
+- `DELETE api/wishlists/:id` - delete a wishlist
+- `PATCH api/wishlists/:id` - update a wishlist
