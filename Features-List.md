@@ -1,6 +1,3 @@
-Description:
-Barnes and Nobel is a site that sells books and related merchandise. People can leave reviews, save items to wishlists, and search for products through categories.
-
 ### 1. Hosting on Render (0.5 days)
 
 ### 2. User Authentication (2 days)
