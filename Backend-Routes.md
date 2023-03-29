@@ -15,3 +15,9 @@
 - `POST api/cart_items/:id` - add items to cart
 - `PATCH api/cart_items/:id` - update cart items
 - `DELETE api/cart_items/:id` - remove cart items
+
+`wishlists`
+- `GET api/wishlists/:id` - return a wishlist of items
+- `POST api/wishlists/:id` - create a wishlist
+- `DELETE api/wishlist/:id` - delete a wishlist
+- `PATCH api/wishlist/:id` - update a wishlist
