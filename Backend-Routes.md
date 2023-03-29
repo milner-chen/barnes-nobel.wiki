@@ -7,6 +7,7 @@
 - `DELETE /api/session` - logout
 
 `products`
-- `GET /api/chirps` - return products 
+- `GET /api/products/:category` - return products by category
 - `GET /api/products/:id` - return product show page
-- `POST`
+
+``
