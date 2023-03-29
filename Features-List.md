@@ -31,5 +31,5 @@ Barnes and Nobel is a site that sells books and related merchandise. People can 
 ### 7. Production README (0.5 days)
 
 ### Bonus
-1. Ratings and Reviews
-2. Recently viewed
+- Ratings and Reviews
+- Recently viewed
