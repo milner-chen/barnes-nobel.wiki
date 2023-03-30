@@ -5,10 +5,10 @@
 **`session`**
 - `POST /api/session` - login
 - `DELETE /api/session` - logout
+- `GET /api/sessiom` - restore session
 
 **`products`**
-- `GET /api/products/:category` - return products by category
-- `GET /api/products/:id` - return product show page
+- `GET /api/products?category=` - return products by category
 
 **`cart_items`**
 - `GET api/cart_items` - list items in cart
