@@ -28,7 +28,7 @@
 - index on `seller_id`
 - index on `category`
 - `seller_id` references `user`
-- `belongs_to user`
+- `belongs_to seller`
 
 ## `cart_items`
 | `column name` | `data type` | `details`                      |
