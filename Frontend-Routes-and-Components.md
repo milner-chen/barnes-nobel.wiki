@@ -1,6 +1,5 @@
 - `/`
     - `Splash`
-- `/products`
     - `ProductsIndex`
 - `/products/:productId`
     - `ProductShow`
