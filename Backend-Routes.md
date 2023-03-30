@@ -1,3 +1,6 @@
+## HTML
+
+## API Endpoints
 **`users`**
 - `GET /api/users/:id` - return user information
 - `POST /api/users` - sign up
