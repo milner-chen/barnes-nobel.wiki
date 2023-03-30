@@ -5,7 +5,7 @@
 - Users can navigate the site with the demo login.
 - While logged out, users can still add to cart.
 
-### 3. Listings (3 days)
+### 3. Products (3 days)
 - Users can browse products by category
 - Users can add listing to cart or whishlist.
 - User can filter listings.
