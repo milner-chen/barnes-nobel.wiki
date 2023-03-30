@@ -23,15 +23,15 @@
         cartItems: {
             1: {
                 id: 1,
-                user_id: 3,
-                product_id: 7,
+                userId: 3,
+                productId: 7,
                 quantity: 1
             }
         },
         wishlists: {
             2: {
                 id: 2,
-                user_id: 3,
+                userId: 3,
                 name: 'christmas gifts',
                 description: 'what to get people for christmas'
             }
@@ -39,9 +39,9 @@
         whishlistItems: {
             4: {
                 id: 4,
-                wishlist_id: 2,
-                product_id: 19,
-                in_cart: false
+                wishlistId: 2,
+                productId: 19,
+                inCart: false
             }
         }
     },
