@@ -1,7 +1,7 @@
 ```js
 
 {
-    entitites: {
+    entities: {
         users: {
             5: {
                 id: 5,
@@ -20,7 +20,7 @@
                 category: 'Classics'
             }
         },
-        cart_items: {
+        cartItems: {
             1: {
                 id: 1,
                 user_id: 3,
@@ -36,7 +36,7 @@
                 description: 'what to get people for christmas'
             }
         },
-        whishlist_items: {
+        whishlistItems: {
             4: {
                 id: 4,
                 wishlist_id: 2,
