@@ -1,6 +1,7 @@
 - `/`
     - `Splash`
     - `ProductsIndex`
+- `/products/:category`
 - `/products/:productId`
     - `ProductShow`
 - `/whishlists/:wishlistId`
