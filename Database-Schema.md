@@ -2,7 +2,6 @@
 | column name       |  data type  |  details                  |
 |-------------------|-------------|---------------------------|
 | `id`              | bigint      | not null, primary key     |
-| `username`        | string      | indexed, unique           |
 | `f_name`          | string      | not null, string          |
 | `l_name`          | string      | not null, string          |
 | `email`           | string      | not null, indexed, unique |
