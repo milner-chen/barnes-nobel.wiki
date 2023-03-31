@@ -2,7 +2,9 @@
 | column name       |  data type  |  details                  |
 |-------------------|-------------|---------------------------|
 | `id`              | bigint      | not null, primary key     |
-| `username`        | string      | not null, indexed, unique |
+| `username`        | string      | indexed, unique           |
+| `f_name`          | string      | not null, string          |
+| `l_name`          | string      | not null, string          |
 | `email`           | string      | not null, indexed, unique |
 | `password digest` | string      | not null                  |
 | `session token`   | string      | not null, indexed, unique |
@@ -18,7 +20,7 @@
 | `column name` | `data type` | `details`                      |
 |---------------|-------------|--------------------------------|
 | `id`          | bigint      | not null, primary key          |
-| `seller   `   | string      | not null, indexed, foreign key |
+| `seller`      | string      | not null, indexed, foreign key |
 | `name`        | string      | not null                       |
 | `price`       | float       | not null                       |
 | `description` | text        | not null                       |
