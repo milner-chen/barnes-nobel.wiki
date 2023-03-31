@@ -18,7 +18,7 @@
 | `column name` | `data type` | `details`                      |
 |---------------|-------------|--------------------------------|
 | `id`          | bigint      | not null, primary key          |
-| `seller_id`   | string      | not null, indexed, foreign key |
+| `seller   `   | string      | not null, indexed, foreign key |
 | `name`        | string      | not null                       |
 | `price`       | float       | not null                       |
 | `description` | text        | not null                       |
@@ -27,8 +27,6 @@
 | `updated_at`  | datetime    | not null                       |
 - index on `seller_id`
 - index on `category`
-//- `seller_id` references `user`
-- `belongs_to seller`
 
 ## `cart_items`
 | `column name` | `data type` | `details`                      |
@@ -72,13 +70,3 @@
 - index on `product_id`
 - `belongs_to wishlist`
 - `belongs_to product`
-
-(new addition)
-## `sellers`
-| `column name` | `data type` | `details`             |
-|---------------|-------------|-----------------------|
-| `id`          | bigint      | not null, primary key |
-| `bio`         | text        | not null              |
-| `created_at`  | datetime    | not null              |
-| `updated_at`  | datetime    | not null              |
-- `has_many products`
