@@ -1,6 +1,8 @@
 - `/`
     - `Splash`
     - `ProductsIndex`
+- `/checkout`
+    - `Cart`
 - `/products/:category`
 - `/products/:productId`
     - `ProductShow`
