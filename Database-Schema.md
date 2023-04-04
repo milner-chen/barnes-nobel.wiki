@@ -19,14 +19,13 @@
 | `column name` | `data type` | `details`                      |
 |---------------|-------------|--------------------------------|
 | `id`          | bigint      | not null, primary key          |
-| `seller`      | string      | not null, indexed, foreign key |
+| `author`      | string      | not null, indexed, foreign key |
 | `name`        | string      | not null                       |
 | `price`       | float       | not null                       |
 | `description` | text        | not null                       |
 | `category`    | string      | not null, indexed              |
 | `created_at`  | datetime    | not null                       |
 | `updated_at`  | datetime    | not null                       |
-- index on `seller_id`
 - index on `category`
 
 ## `cart_items`
